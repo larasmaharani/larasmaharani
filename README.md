@@ -1,32 +1,85 @@
-<h1 align="center">Hi 👋, I'm Laras</h1>
 
-## 📈Stats
+<h1 align="center">Hi 👋, I'm Laras!</h1>
+
+<p align="center">
+  <b>Software Quality Assurance | Quality Engineer</b>
+</p>
+
+<p align="center">
+  Passionate about software quality, test automation, and building reliable applications.
+</p>
+
+---
+
+
+## 📊 GitHub Stats
+
+<div align="center">
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api?username=larasmaharani&show_icons=true&bg_color=161B22&title_color=58A6FF&text_color=D1D5DB&icon_color=58A6FF&ring_color=58A6FF&border_color=30363D&border_radius=15"
+    alt="Laras GitHub Stats"
+  />
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=larasmaharani&layout=compact&langs_count=8&bg_color=161B22&title_color=58A6FF&text_color=D1D5DB&border_color=30363D&border_radius=15"
+    alt="Laras Most Used Languages"
+  />
+</div>
+
+---
+
+## 🛠️ Skills & Tools
+
+### 🧪 Quality Assurance
+
+![Manual Testing](https://img.shields.io/badge/Manual_Testing-1C3F8F?style=flat-square)
+![Functional Testing](https://img.shields.io/badge/Functional_Testing-1C3F8F?style=flat-square)
+![Regression Testing](https://img.shields.io/badge/Regression_Testing-1C3F8F?style=flat-square)
+![Exploratory Testing](https://img.shields.io/badge/Exploratory_Testing-1C3F8F?style=flat-square)
+![Black Box Testing](https://img.shields.io/badge/Black_Box_Testing-1C3F8F?style=flat-square)
+![API Testing](https://img.shields.io/badge/API_Testing-1C3F8F?style=flat-square)
+![Test Case Design](https://img.shields.io/badge/Test_Case_Design-1C3F8F?style=flat-square)
+![Test Planning](https://img.shields.io/badge/Test_Planning-1C3F8F?style=flat-square)
+![UAT](https://img.shields.io/badge/UAT-1C3F8F?style=flat-square)
+
+### ⚙️ Automation & Testing Tools
+
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![REST Assured](https://img.shields.io/badge/REST_Assured-16A085?style=flat-square)
+![Serenity BDD](https://img.shields.io/badge/Serenity_BDD-16A085?style=flat-square)
+![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=flat-square&logo=cucumber&logoColor=white)
+![Appium](https://img.shields.io/badge/Appium-662D91?style=flat-square)
+![JMeter](https://img.shields.io/badge/Apache_JMeter-D22128?style=flat-square&logo=apachejmeter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Trello](https://img.shields.io/badge/Trello-0052CC?style=flat-square&logo=trello&logoColor=white)
+
+### 💻 Programming & Analysis
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Requirements Analysis](https://img.shields.io/badge/Requirements_Analysis-64748B?style=flat-square)
+![BPMN](https://img.shields.io/badge/BPMN-64748B?style=flat-square)
+![Use Case](https://img.shields.io/badge/Use_Case-64748B?style=flat-square)
+
+---
+
+## 🔗 Connect With Me
+
 <p align="left">
-<a href="https://github.com/larasmaharani">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=larasmaharani&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=larasmaharani&layout=compact&langs_count=8&theme=algolia"/>
-</a>
-</p>
-
-## 🔨Tools
-![Java](https://img.shields.io/badge/-java-181717?style=for-the-badge&logo=java)
-![Javascript](https://img.shields.io/badge/-javascript-181717?style=for-the-badge&logo=javascript)
-![Postman](https://img.shields.io/badge/-postman-181717?style=for-the-badge&logo=postman)
-![MySQL](https://img.shields.io/badge/-mysql-181717?style=for-the-badge&logo=mysql)
-![Microsoft SQL](https://img.shields.io/badge/-mssql-181717?style=for-the-badge&logo=mssql)
-![Jira](https://img.shields.io/badge/-jira-181717?style=for-the-badge&logo=jira)
-![Github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
-## 🔗Connect
-<p>
-    <a href="https://www.linkedin.com/in/laras-maharani" target="blank"><img src="https://img.shields.io/badge/-linkedin-181717?style=for-the-badge&logo=linkedin" /></a>
-    <a href="https://www.instagram.com/larasmharani/" target="blank"><img src="https://img.shields.io/badge/-instagram-181717?style=for-the-badge&logo=instagram" /></a>
-</p>
-
-
-### 📝Contact me!
-<p>
-    <a href="mailto: larasatimaharanii@gmail.com" target="blank"><img src="https://img.shields.io/badge/-gmail-181717?style=for-the-badge&logo=gmail" /></a>
+  <a href="https://www.linkedin.com/in/laras-maharani">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/larasmharani/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="mailto:larasatimaharanii@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
