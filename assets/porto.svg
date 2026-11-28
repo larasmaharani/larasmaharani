@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="125" height="28" viewBox="0 0 125 28">
+  <rect width="125" height="28" fill="#FF5917"></rect>
+
+  <circle cx="17" cy="14" r="9" fill="white"></circle>
+
+  <text x="17" y="14" text-anchor="middle" dominant-baseline="central" font-family="Georgia, serif" font-style="italic" font-size="18" fill="#FF5917">L</text>
+
+  <text x="76" y="14" text-anchor="middle" dominant-baseline="central" font-family="Verdana, sans-serif" font-size="10" font-weight="bold" letter-spacing="1.5" fill="white">PORTFOLIO</text>
+</svg>
